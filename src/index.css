@@ -1,0 +1,42 @@
+@import "tailwindcss";
+/* Usando para instalar tailwind css */
+/* Directiva para cargar la fuente de forma local usando tailwind */
+/* Ya que lo tengo en local , necesito cargar una vez por cada tamaño de fuente */
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("../src/assets/fonts/Poppins/Poppins-ExtraLight.ttf") format("woff2");
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../src/assets/fonts/Poppins/Poppins-Regular.ttf") format("woff2");
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../src/assets/fonts/Poppins/Poppins-SemiBold.ttf") format("woff2");
+}
+
+@theme {
+  --color-Red: hsl(0, 78%, 62%);
+  --color-Cyan: hsl(180, 62%, 55%);
+  --color-Orange: hsl(34, 97%, 64%);
+  --color-Blue: hsl(212, 86%, 64%);
+  --color-Grey-500: hsl(234, 12%, 34%);
+  --color-Grey-400: hsl(212, 6%, 44%);
+  --color-White: hsl(0, 0%, 100%);
+  --font-Poppins: "Poppins";
+}
+/* Colors */
+/* Directiva para definir variables de colores  en tailwind css  => --color-*/
+/* Cargo la fuente a utilizar al final de las lineas  => directiva => --font-*/
